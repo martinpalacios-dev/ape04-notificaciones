@@ -1,0 +1,5 @@
+# Copia este archivo como application-local.properties y completa los valores.
+# application-local.properties NO se sube a Git.
+app.notificacion-key=COLOCA_LA_MISMA_CLAVE_DE_servicios.notificaciones.key_DE_JAVA
+spring.rabbitmq.username=COLOCA_USUARIO_RABBITMQ
+spring.rabbitmq.password=COLOCA_CLAVE_RABBITMQ
