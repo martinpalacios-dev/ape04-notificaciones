@@ -1,0 +1,9 @@
+target/
+.vscode/
+.idea/
+*.class
+*.jar
+.env
+
+### Secretos locales (no subir)
+src/main/resources/application-local.properties
